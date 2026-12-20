@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flourishing Together: A Manifesto</title>
-<meta name="claude:search" content="A one-page website for Flourishing Together: A Manifesto, a short values statement about using AI in service of human dignity and flourishing. It lists five value pairs in the style of the Agile Manifesto, then five dimensions of flourishing, each with a reflection question. Deep-teal header with a gold rule, warm ivory page, left-aligned text and value pairs set as large type, and an open list of five dimensions with outline icons.">
+<meta name="claude:search" content="A one-page website for Flourishing Together: A Manifesto, a short values statement about using AI in service of human dignity and flourishing. It lists five value pairs in the style of the Agile Manifesto, then five dimensions of flourishing, each with a reflection question. Deep ivory header with gold, teal and orange lines weaving across its base, white values section, an ivory invitation band, white dimensions and a deep ivory footer whose woven lines mirror the header, left-aligned text and value pairs set as large type, and an open list of five dimensions with outline icons.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Sora:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* Daybreak tokens: golden sun over deep teal, warm ivory ground */
 :root{color-scheme:light dark;
---surface:light-dark(#FFFCF4,#0F2226);--raised:light-dark(#FFFFFF,#16303A);
+--surface:light-dark(#FFFCF4,#0F2226);--deep:light-dark(#F5EEDC,#081416);--raised:light-dark(#FFFFFF,#16303A);
 --ink:light-dark(#16292E,#F4F1E8);--muted:light-dark(#55666A,#A9B8BA);--line:light-dark(#ECE5D3,#24414A);
 --teal:light-dark(#12383F,#1B4A53);--gold:light-dark(#FFC21A,#FFC93A);--orange:light-dark(#FF8A1F,#FF9A3D);
 --gold-soft:light-dark(#FFF1CC,#43361A);--focus:light-dark(#A86A00,#FFC93A);
@@ -28,21 +28,28 @@ h1,h2,h3{font-family:var(--display);font-weight:600;margin:0}
 <body>
 
 <style>
-.hero{background:#12383F;color:#F4F1E8;padding:88px 0 80px;border-bottom:6px solid #FFC21A}
+.hero{position:relative;overflow:hidden;background:var(--deep);color:var(--ink);padding:80px 0 124px}
+.hero .wrap{position:relative;z-index:1}
+.hero svg{position:absolute;left:0;bottom:0;width:100%;height:120px;pointer-events:none}
 .hero .wrap{display:grid;gap:24px}
 .hero h1{font-size:clamp(24px,4.4vw,46px);line-height:1.12;letter-spacing:-.02em}
 .hero h1 span{white-space:nowrap}
-.hero p{font-size:clamp(17px,2.2vw,21px);max-width:62ch;margin:0;color:#DCE4E2}
+.hero p{font-size:clamp(17px,2.2vw,21px);max-width:62ch;margin:0;color:var(--muted)}
 </style>
 <header class="hero">
   <div class="wrap">
     <h1><span>Flourishing Together:</span> <span>A Manifesto</span></h1>
     <p>We are exploring how AI can serve human dignity and flourishing by using it ourselves and helping others use it well.</p>
   </div>
+  <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke-linecap="round">
+    <path d="M0 70 C200 10 400 110 600 60 S1000 20 1200 70" style="stroke:var(--gold)" stroke-width="5"/>
+    <path d="M0 50 C220 110 420 20 600 70 S980 100 1200 45" style="stroke:light-dark(#12383F,#A9B8BA)" stroke-width="3"/>
+    <path d="M0 90 C180 60 420 70 600 85 S1000 50 1200 90" style="stroke:var(--orange)" stroke-width="2" opacity=".8"/>
+  </svg>
 </header>
 
 <style>
-.values{padding:72px 0 64px}
+.values{background:var(--raised);padding:64px 0}
 .col{max-width:820px;margin:0 auto}
 .lead{font-family:var(--display);font-size:20px;margin:0 0 20px}
 .pairs{list-style:none;margin:0;padding:0;display:grid;gap:30px}
@@ -50,7 +57,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;margin:0}
 .pairs .second{display:block;margin-top:4px;color:var(--muted);font-size:17px}
 .pairs .over{font-weight:600;margin-right:6px}
 .both{margin:44px 0 0;color:var(--muted);max-width:60ch}
-.note{background:color-mix(in srgb,var(--gold-soft) 45%,var(--surface));padding:48px 0}
+.note{background:var(--surface);color:var(--ink);padding:56px 0}
 .note p{margin:0}
 .note .invite{font-family:var(--display);font-weight:600;font-size:clamp(19px,2.6vw,22px);line-height:1.4;max-width:36ch}
 </style>
@@ -68,7 +75,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;margin:0}
 </section>
 
 <style>
-.dims{padding:72px 0}
+.dims{background:var(--raised);padding:64px 0}
 .dims h2{font-size:clamp(26px,4vw,34px);line-height:1.15;letter-spacing:-.01em}
 .dims .intro{max-width:60ch;margin:16px 0 48px;color:var(--muted);font-size:17px}
 .dim{padding:32px 0;border-top:1px solid var(--line);display:grid;gap:10px}
@@ -91,12 +98,19 @@ h1,h2,h3{font-family:var(--display);font-weight:600;margin:0}
 </section>
 
 <style>
-footer{background:#12383F;color:#DCE4E2;padding:40px 0;font-size:14px}
+footer{position:relative;overflow:hidden;background:var(--deep);color:var(--muted);padding:104px 0 40px;font-size:14px}
+footer .wrap{position:relative;z-index:1}
+footer svg{position:absolute;left:0;top:0;width:100%;height:80px;pointer-events:none;transform:scaleY(-1)}
 footer p{margin:0}
-footer a{color:#FFD15C;font-weight:600;text-decoration:underline;text-decoration-color:#FFC21A;text-decoration-thickness:2px;text-underline-offset:3px}
-footer a:focus-visible{outline:2px solid #FFC93A;outline-offset:2px;border-radius:2px}
+footer a{color:light-dark(#12383F,#FFD15C);font-weight:600;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:3px}
+footer a:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:2px}
 </style>
 <footer>
+  <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke-linecap="round">
+    <path d="M0 70 C200 10 400 110 600 60 S1000 20 1200 70" style="stroke:var(--gold)" stroke-width="5"/>
+    <path d="M0 50 C220 110 420 20 600 70 S980 100 1200 45" style="stroke:light-dark(#12383F,#A9B8BA)" stroke-width="3"/>
+    <path d="M0 90 C180 60 420 70 600 85 S1000 50 1200 90" style="stroke:var(--orange)" stroke-width="2" opacity=".8"/>
+  </svg>
   <div class="wrap">
     <p>Inspired by Pope Leo XIV's <a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html"><i>Magnifica Humanitas</i></a>, the <a href="https://agilemanifesto.org/">Agile Manifesto</a>, and the <a href="https://www.slopmanifesto.com/">No AI Slop Manifesto</a>.</p>
   </div>
@@ -114,13 +128,13 @@ footer a:focus-visible{outline:2px solid #FFC93A;outline-offset:2px;border-radiu
   document.getElementById("pairs").innerHTML = pairs.map(([a, b]) =>
     `<li><span class="first">${a}</span><span class="second"><span class="over">over</span>${b}</span></li>`).join("");
 
-  // Outline icons, 24px grid, 1.5px stroke (Daybreak iconography)
+  // Lucide icons (lucide.dev, ISC licence), drawn at stroke-width 1.5 per Daybreak
   const icons = {
-    sprout: '<path d="M12 21v-9"/><path d="M12 12c0-4.5 3-7 8-7 0 4.5-3 7-8 7z"/><path d="M12 14.5c0-3.5-2.5-6-6.5-6 0 3.5 2.5 6 6.5 6z"/>',
-    compass: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
-    people: '<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17.5 14c2.2.3 3.5 2.2 3.5 4.5"/>',
-    blocks: '<rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5" stroke-dasharray="2.5 2"/>',
-    globe: '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>'
+    sprout: '<path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/>',
+    compass: '<path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/><circle cx="12" cy="12" r="10"/>',
+    people: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+    blocks: '<rect width="7" height="7" x="14" y="3" rx="1"/><path d="M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3"/>',
+    globe: '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>'
   };
   const dims = [
     ["sprout", "Formation", "Who we are becoming",
