@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flourishing Together: A Manifesto</title>
+<meta name="claude:search" content="A one-page website for Flourishing Together: A Manifesto, a short values statement about using AI in service of human dignity and flourishing. It lists five value pairs in the style of the Agile Manifesto, then five dimensions of flourishing, each with a reflection question. Deep-teal header with a gold rule, warm ivory page, left-aligned text and value pairs set as large type, and an open list of five dimensions with outline icons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Sora:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Daybreak tokens: golden sun over deep teal, warm ivory ground */
+:root{color-scheme:light dark;
+--surface:light-dark(#FFFCF4,#0F2226);--raised:light-dark(#FFFFFF,#16303A);
+--ink:light-dark(#16292E,#F4F1E8);--muted:light-dark(#55666A,#A9B8BA);--line:light-dark(#ECE5D3,#24414A);
+--teal:light-dark(#12383F,#1B4A53);--gold:light-dark(#FFC21A,#FFC93A);--orange:light-dark(#FF8A1F,#FF9A3D);
+--gold-soft:light-dark(#FFF1CC,#43361A);--focus:light-dark(#A86A00,#FFC93A);
+--display:"Sora","Manrope",system-ui,sans-serif;--sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+--shadow:0 1px 2px rgba(22,41,46,.06),0 1px 1px rgba(22,41,46,.04)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--surface);color:var(--ink);font:16px/1.65 var(--sans);overflow-x:clip}
+h1,h2,h3{font-family:var(--display);font-weight:600;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:#12383F;color:#F4F1E8;padding:88px 0 80px;border-bottom:6px solid #FFC21A}
+.hero .wrap{display:grid;gap:24px}
+.hero h1{font-size:clamp(24px,4.4vw,46px);line-height:1.12;letter-spacing:-.02em}
+.hero h1 span{white-space:nowrap}
+.hero p{font-size:clamp(17px,2.2vw,21px);max-width:62ch;margin:0;color:#DCE4E2}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <h1><span>Flourishing Together:</span> <span>A Manifesto</span></h1>
+    <p>We are exploring how AI can serve human dignity and flourishing by using it ourselves and helping others use it well.</p>
+  </div>
+</header>
+
+<style>
+.values{padding:72px 0 64px}
+.col{max-width:820px;margin:0 auto}
+.lead{font-family:var(--display);font-size:20px;margin:0 0 20px}
+.pairs{list-style:none;margin:0;padding:0;display:grid;gap:30px}
+.pairs .first{display:block;font-family:var(--display);font-weight:600;font-size:clamp(22px,3.2vw,28px);line-height:1.2;letter-spacing:-.01em}
+.pairs .second{display:block;margin-top:4px;color:var(--muted);font-size:17px}
+.pairs .over{font-weight:600;margin-right:6px}
+.both{margin:44px 0 0;color:var(--muted);max-width:60ch}
+.note{background:color-mix(in srgb,var(--gold-soft) 45%,var(--surface));padding:48px 0}
+.note p{margin:0}
+.note .invite{font-family:var(--display);font-weight:600;font-size:clamp(19px,2.6vw,22px);line-height:1.4;max-width:36ch}
+</style>
+<section class="values">
+  <div class="wrap col">
+    <p class="lead">Through this work, we have come to value:</p>
+    <ul class="pairs" id="pairs"></ul>
+    <p class="both">We recognize the value of both sides. When these priorities compete, we give greater weight to what comes first in each pair.</p>
+  </div>
+</section>
+<section class="note">
+  <div class="wrap col">
+    <p class="invite">We invite you to make these aspirations your own and discover how they might take shape in your everyday life.</p>
+  </div>
+</section>
+
+<style>
+.dims{padding:72px 0}
+.dims h2{font-size:clamp(26px,4vw,34px);line-height:1.15;letter-spacing:-.01em}
+.dims .intro{max-width:60ch;margin:16px 0 48px;color:var(--muted);font-size:17px}
+.dim{padding:32px 0;border-top:1px solid var(--line);display:grid;gap:10px}
+.dim .head{display:flex;align-items:center;gap:14px}
+.dim .head svg{width:30px;height:30px;flex:none;fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.dim h3{font-size:22px}
+.dim .sub{margin:0 0 0 44px;font-size:14px;color:var(--muted);font-weight:500}
+.dim p{margin:0}
+.dim .text{margin-left:44px;max-width:60ch}
+.dim .q{margin:6px 0 0 44px;font-family:var(--display);font-weight:600;font-size:17px;line-height:1.45}
+.dim .q span{background:linear-gradient(transparent 62%,var(--gold-soft) 62%);padding:0 2px}
+@media(max-width:600px){.dim .sub,.dim .text,.dim .q{margin-left:0}}
+</style>
+<section class="dims">
+  <div class="wrap col">
+    <h2>Five dimensions of flourishing together</h2>
+    <p class="intro">We grow through one another. Our choices shape who we become, how we relate to others, and the world we share. As we explore what AI makes possible, we remain attentive to what we might lose and who might bear the cost.</p>
+    <div id="grid"></div>
+  </div>
+</section>
+
+<style>
+footer{background:#12383F;color:#DCE4E2;padding:40px 0;font-size:14px}
+footer p{margin:0}
+footer a{color:#FFD15C;font-weight:600;text-decoration:underline;text-decoration-color:#FFC21A;text-decoration-thickness:2px;text-underline-offset:3px}
+footer a:focus-visible{outline:2px solid #FFC93A;outline-offset:2px;border-radius:2px}
+</style>
+<footer>
+  <div class="wrap">
+    <p>Inspired by Pope Leo XIV's <a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html"><i>Magnifica Humanitas</i></a>, the <a href="https://agilemanifesto.org/">Agile Manifesto</a>, and the <a href="https://www.slopmanifesto.com/">No AI Slop Manifesto</a>.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const pairs = [
+    ["Growing as people", "accomplishing more"],
+    ["Deepening understanding", "accumulating knowledge"],
+    ["Strengthening relationships", "streamlining interactions"],
+    ["Expanding participation", "expanding production"],
+    ["Serving the common good", "seeking competitive advantage"]
+  ];
+  document.getElementById("pairs").innerHTML = pairs.map(([a, b]) =>
+    `<li><span class="first">${a}</span><span class="second"><span class="over">over</span>${b}</span></li>`).join("");
+
+  // Outline icons, 24px grid, 1.5px stroke (Daybreak iconography)
+  const icons = {
+    sprout: '<path d="M12 21v-9"/><path d="M12 12c0-4.5 3-7 8-7 0 4.5-3 7-8 7z"/><path d="M12 14.5c0-3.5-2.5-6-6.5-6 0 3.5 2.5 6 6.5 6z"/>',
+    compass: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+    people: '<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17.5 14c2.2.3 3.5 2.2 3.5 4.5"/>',
+    blocks: '<rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5" stroke-dasharray="2.5 2"/>',
+    globe: '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>'
+  };
+  const dims = [
+    ["sprout", "Formation", "Who we are becoming",
+     "How we use AI shapes who we become. We embrace new challenges, help one another develop new abilities, and take ownership of what we create with AI.",
+     "What could I learn to do that once seemed out of reach?"],
+    ["compass", "Wisdom", "How we understand the world",
+     "We can use AI to question our assumptions and connect ideas across fields. Listening to others helps us make sense of what we learn.",
+     "What might I discover by approaching this from another perspective?"],
+    ["people", "Relationships", "How we relate to one another",
+     "AI can help us better understand the people around us. We can use it to bridge language barriers and make more time to listen and care for one another.",
+     "How might I come to know someone better?"],
+    ["blocks", "Participation", "How we contribute together",
+     "AI can help more people contribute and have a say in what we build together. That includes deciding which problems to tackle and whose experience can guide us.",
+     "Who could now contribute where they previously could not?"],
+    ["globe", "Service", "What we contribute to the world",
+     "We seek to share the benefits of progress, respond to unmet needs, and care for creation. We give particular attention to those who might otherwise be overlooked, excluded, or harmed.",
+     "Whose needs could I help meet that have gone unmet?"]
+  ];
+  document.getElementById("grid").innerHTML = dims.map(([e, n, s, t, q]) =>
+    `<article class="dim"><div class="head"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[e]}</svg><h3>${n}</h3></div><p class="sub">${s}</p><p class="text">${t}</p><p class="q"><span>${q}</span></p></article>`).join("");
+}
+</script>
+</body>
+</html>
